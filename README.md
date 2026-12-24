@@ -2,6 +2,7 @@
 
 Étudiante en 3ème année de Licence en Technologies de l'Information (Systèmes Embarqués) à l'**ISET Radès**.
 À la recherche d'un **stage PFE à partir de février 2027** (Tunis).
+📄 **[Télécharger mon CV (PDF)](CV_Rania_Boumnigel_PFE_2027.pdf)**
 
 ## 🔧 Ce que je fais
 - Programmation embarquée en C sur ESP32, STM32 et Raspberry Pi
